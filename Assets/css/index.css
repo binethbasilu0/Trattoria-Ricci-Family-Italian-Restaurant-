@@ -15,6 +15,7 @@ body{
 
 header{
     display:flex;
+    flex-wrap: wrap;
     justify-content:space-between;
     align-items:center;
     padding:20px 60px;
@@ -61,7 +62,6 @@ button{
     justify-content:center;
     align-items:center;
     color:white;
-    text-align:center;
 }
 
 .hero h1{
@@ -69,7 +69,7 @@ button{
 }
 
 .hero p{
-    margin:20px 0;
+    margin:20px ;
 }
 
 .viewMenu{
@@ -217,6 +217,11 @@ section{
 .reservation{
     display:flex;
     gap:40px;
+}
+
+.reservation .reservation-info{
+    height: 100;
+    width: 50;
 }
 
 .reservation form{
