@@ -113,19 +113,16 @@ section{
 
 .featured{
     text-align:center;
+    background:#efe9cf;
 }
 
-.featured .dish{
-    display:inline-block;
-    width:300px;
-    margin:20px;
-    background:white;
-    border-radius:10px;
-    overflow:hidden;
-    vertical-align:top;
+.dishSpaghetti img{
+    width:100%;
 }
-
-.dish img{
+.dishPizza img{
+    width:100%;
+}
+.dishTiramisu img{
     width:100%;
 }
 
@@ -133,6 +130,37 @@ section{
 .dish p,
 .dish strong{
     padding:10px;
+}
+
+.featured .dishSpaghetti{
+    display:inline-block;
+    width:300px;
+    height: 420px;
+    margin:20px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    vertical-align:top;
+}
+.featured .dishPizza{
+    display:inline-block;
+    width:300px;
+    height: 420px;
+    margin:20px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    vertical-align:top;
+}
+.featured .dishTiramisu{
+    display:inline-block;
+    width:300px;
+    height: 420px;
+    margin:20px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    vertical-align:top;
 }
 
 /* Features */
@@ -149,6 +177,15 @@ section{
 }
 
 /* FAQ */
+.faq{
+    background:#efe9cf;
+}
+
+.sectionTitle p,h2{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+}
 
 .question{
     background:white;
@@ -163,6 +200,16 @@ section{
     background:url("../Images/elegant\ private\ event\ space.png") center/cover;
     color:white;
     text-align:left;
+}
+
+.events button{
+    background:white;
+    color:#7d0000;
+    font-weight: bold;
+    border:none;
+    padding:12px 22px;
+    border-radius:5px;
+    cursor:pointer;
 }
 
 /* Reservation */
